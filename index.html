@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio website</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="https://kit.fontawesome.com/fc4cd9ea15.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="header">
+        <div class="container">
+            <nav>
+                <img src="./fari.jpg" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-square-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Full Stack Developer</p>
+                <h1>Hi,I'm <br><span>Fareeda Sheik</span><br>from MVGR <br>College</h1>
+            </div>
+        </div>
+</div>
+    <!---------------about-------->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="./fariiii.jpg" >
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>
+Hi! I'm <strong>Fareeda Begum Sheik</strong>, a passionate Full Stack Developer with expertise in the <strong>MERN stack</strong> (MongoDB, Express.js, React, Node.js) and a solid foundation in programming languages like <strong>C, C++, Java, Python, and JavaScript</strong>.  
+I enjoy transforming ideas into real-world web applications with clean, efficient code and intuitive user experiences.  
+Actively participating in hackathons and building innovative projects, I thrive on challenges and teamwork to deliver impactful solutions.  
+Always learning and exploring new technologies, I aim to create modern, scalable, and user-centric digital experiences.
+</p>
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('experience')" >Experience</p>
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab " id="skills">
+                    <ul>
+  <li><span>Full Stack Development (MERN)</span><br>Building end-to-end web applications using <strong>MongoDB, Express.js, React, Node.js</strong></li>
+  <li><span>Frontend Development</span><br>Designing responsive UI/UX interfaces with <strong>HTML, CSS, JavaScript, React</strong></li>
+  <li><span>Backend Development</span><br>Server-side development using <strong Node.js, Python, C, C++</strong> and API integrations</li>
+  <li><span>Database Management</span><br>Designing and managing databases using <strong>MongoDB, SQL</strong></li>
+  <li><span>Programming Languages</span><br>Proficient in <strong>C, C++, Java, Python, JavaScript</strong></li>
+  <li><span>Data Structures & Algorithms (DSA)</span><br>Problem-solving and optimizing code with <strong>C,Java,Python</strong></li>
+  <li><span>Project & Hackathon Experience</span><br>Building innovative projects and participating in hackathons</li>
+  <li><span>Chatbot Development</span><br>Creating chatbots using <strong>Botpress</strong> and AI-based interactions</li>
+  <li><span>Soft Skills</span><br>Effective communication, teamwork, problem-solving, and time management</li>
+</ul>
+
+                </div>
+                <div class="tab-contents"  id="experience">
+                <ul>
+  <li><span>2025 - Present</span><br>
+      ● MVGR Sankalp Hackathon Winner 2025<br>
+      ● Team Lead for Major Project: Built a Full Stack Web Application for 
+        College Placement Management System using MERN.
+</li>
+
+  <li><span>2024 - 2025</span><br>
+      ● Internship: AICTE Android Developer Internship<br>
+      ● Secured 19th Position out of 59 teams in Hackathon conducted by ANITS</li>
+
+  <li><span>2023 - 2024</span><br>
+      ● Participated in Hack2Impact Hackathon at GVP, Visakhapatnam<br>
+      ● Developed Mini Full-Stack Projects using MERN stack<br>
+
+  <li><span>2022 - 2023</span><br>
+      ● Coding Competition Participant at MVGR<br>
+      ● Active Member of College Coding Club, MVGR
+      </li>
+</ul>
+
+                </div>
+                <div class="tab-contents"  id="education">
+                    <ul>
+                        <li><span>2022-2026</span><br>B.Tech,CSE from MVGR College</li>
+                        <li><span>2020-2022</span><br>Intermediate,M.P.C from A.P Model School& Junior college with(82.4%)</li>
+                        <li><span>2019-2020</span><br> Schooling from Z.P.High School with (93.3%)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--services      -->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>Full Stack Web Development</h2>
+                <p>I build dynamic, responsive, and performance-driven web applications 
+                using modern technologies like React, Node.js, Express.js, and MongoDB. 
+                My focus is on creating seamless user experiences with clean, efficient code 
+                and scalable backend logic.</p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-palette"></i>
+                <h2>UI/UX Design</h2>
+                <p>I design elegant and intuitive interfaces that make technology feel simple. 
+                With an eye for detail and usability, I create designs that are not only 
+                visually appealing but also focused on user engagement and accessibility.</p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-brands fa-android"></i>
+                <h2>App Development</h2>
+                <p>I develop functional and user-friendly Android applications 
+                that deliver real-world solutions. From concept to deployment, 
+                I ensure every app blends creativity, smooth performance, and reliability.</p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-brain"></i>
+                <h2>AI & Machine Learning Projects</h2>
+                <p>I integrate Artificial Intelligence into applications — 
+                building projects like Emotion Detectors, Voice Assistants, and 
+                Sentiment Analyzers. My goal is to make smart systems that understand, 
+                learn, and respond intelligently.</p>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-server"></i>
+                <h2>Project Deployment & Cloud</h2>
+                <p>I deploy and maintain applications on platforms like Google Cloud and Streamlit. 
+                I ensure smooth hosting, secure databases, and optimized performance 
+                for reliable, production-ready projects.</p>
+                <a href="#">Learn more</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--- portfolio-->
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="./car.jpg">
+                <div class="layer">
+                    <h3>CAR RENTAL PLATFORM</h3>
+                    <p>
+                        Created a responsive full-stack website for booking, managing, 
+                        and tracking car rentals with secure authentication and role-based dashboards.
+                    </p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="./dark.jpg">
+                <div class="layer">
+                    <h3>Deceptive Subscriptions & Dark UX Patterns Detection</h3>
+                    <p>
+                      The system detects deceptive subscriptions and dark UX patterns
+                       in websites using AI.
+                       Experience ethical design detection that helps users make
+                        safer online choices!
+                    </p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="./MVGR.jpg">
+                <div class="layer">
+                    <h3>MVGR COLLEGE CHATBOT USING BOTPRESS</h3>
+                    <p>
+                       The chatbot provides instant assistance to students and 
+                       visitors using AI-powered automation.
+                       Get quick answers about admissions, events,
+                        and campus updates anytime, anywhere!
+                    </p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">see more</a>
+    </div>
+<!--------contact-->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                    <h1 class="sub-title">Contact me</h1>
+                    <p><i class="fa-duotone fa-regular fa-paper-plane"></i> EmailId: sheikfaridhasheik@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i> 9676861887</p>
+                    <div class="social-icons">
+                        <a href="https://github.com/FareedaSheik?tab=repositories" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/fareedabegum-sheik/"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com/"><i class="fa-brands fa-square-instagram"></i></a>
+                        <a href="https://www.whatsapp.com/"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                    <a href="./MVGR 22331A05F8 CSE_STUDENT_RESUME.pdf" download class="btn btn2">Download CV</a>
+            </div>
+        <div class="contact-right"> 
+            <form name="submit-to-google-sheet">
+                <input type="text" name="name" placeholder="your name" required>
+                <input type="email" name="email" placeholder="your Email" required>
+                <textarea name="message" rows="6" placeholder="your message"></textarea>
+                <button type="submit" class="btn btn2">Submit</button>
+            </form>
+            <span id="msg" ></span>
+        </div>
+    </div>
+</div>
+</div>
+<div class="copyright">
+    <p>© 2025 Fareeda Begum Sheik | Crafted with <i class="fa-solid fa-heart"></i> using Code, Creativity & Innovation.</p>
+    <p>All rights reserved.</p>
+</div>
+
+</div>
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(tabname) {
+        for (let tablink of tablinks) {
+            tablink.classList.remove("active-link");
+        }
+        for (let tabcontent of tabcontents) {
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+    <script>
+        var sidemenu=document.getElementById("sidemenu");
+        function openmenu()
+        {
+            sidemenu.style.right="0";
+        }
+        function closemenu()
+        {
+            sidemenu.style.right="-200px";
+        }
+    </script>
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbySmM_1ra5WJnIq6HdweRuLWh43BiyL7r3fuhbJFtWp8wsSTB2M8cQxFj4m51JYN8Gx/exec'
+  const form = document.forms['submit-to-google-sheet']
+    const msg=document.getElementById("msg")
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML="Message sent succesfully"
+        setTimeout(function(){
+            msg.innerHTML=""
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+</body>
+</html>
